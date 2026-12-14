@@ -1,0 +1,15 @@
+{
+  "name": "sipb-sekolah",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup:backend": "cd backend && npm install && npm run db:setup && npm run db:seed",
+    "setup:frontend": "cd frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test:e2e": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1"
+  }
+}
