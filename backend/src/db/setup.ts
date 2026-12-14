@@ -22,7 +22,7 @@ async function setupDatabase() {
 
   try {
     await conn.query(sql);
-    console.log('Database schema sipb_sekolah berhasil dibuat/diperbarui.');
+    console.log('Database schema sipbsekolah berhasil dibuat/diperbarui.');
   } finally {
     await conn.end();
   }
